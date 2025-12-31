@@ -311,6 +311,6 @@ Quer começar a usar? Siga para:
 
 <div align="center">
 
-**[⬅️ Voltar para Home](Home)** | **[Próximo: Quick Start ➡️](Quick-Start)**
+**[⬅️ Voltar para Home](Home)** | **[Próximo: Quick Start ➡️](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Quick-Start-%E2%80%90-FlightOnTime)**
 
 </div>
