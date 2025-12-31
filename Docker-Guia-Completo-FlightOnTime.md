@@ -924,14 +924,13 @@ services:
 
 ## 📚 Próximos Passos
 
-- **[CI/CD Pipeline](CI-CD-Pipeline)** - GitHub Actions com Docker
-- **[Deploy Oracle Cloud](Deploy-Oracle-Cloud)** - Deploy em produção
-- **[Monitoramento](Monitoramento)** - Logs, métricas e alertas
+- **[CI/CD Pipeline](https://github.com/Mateus-Redivo/FlightOnTime/wiki/CI-CD-Pipeline-%E2%80%90-FlightOnTime)** - GitHub Actions com Docker
+
 
 ---
 
 <div align="center">
 
-**[⬅️ Microserviços](Microserviços)** | **[Home](Home)** | **[Próximo: CI/CD ➡️](CI-CD-Pipeline)**
+**[⬅️ Microserviços](Microserviços)** | **[Home](Home)** | **[Próximo: CI/CD ➡️](https://github.com/Mateus-Redivo/FlightOnTime/wiki/CI-CD-Pipeline-%E2%80%90-FlightOnTime)**
 
 </div>
