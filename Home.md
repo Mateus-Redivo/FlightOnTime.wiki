@@ -15,30 +15,11 @@ Bem-vindo à documentação completa do **FlightOnTime**, um sistema inteligente
 - **[Arquitetura do Sistema](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Arquitetura-do--FlightOnTime)** - Visão geral da arquitetura
 - **[Fluxo de Dados](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Fluxo-de-Dados)** - Como os dados fluem pelo sistema
 - **[Microserviços](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Microservi%C3%A7os)** - Detalhamento de cada serviço
-- **[Comunicação entre Serviços](Comunicação-entre-Serviços)** - Protocolos e APIs
 
-
-# 🏠 Wiki FlightOnTime - Início
-
-Bem-vindo à documentação completa do **FlightOnTime**, um sistema inteligente de previsão de atrasos de voos usando Machine Learning!
-
----
-
-## 📚 Índice da Wiki
-
-### 🎯 Primeiros Passos
-- **[Introdução ao Projeto](Introdução-ao-Projeto)** - O que é, objetivos e visão geral
-- **[Quick Start](Quick-Start)** - Começar em 5 minutos
-- **[Guia de Instalação](Guia-de-Instalação)** - Instalação detalhada passo a passo
-
-### 🏗️ Arquitetura e Design
-- **[Arquitetura do Sistema](Arquitetura-do-Sistema)** - Visão geral da arquitetura
-- **[Fluxo de Dados](Fluxo-de-Dados)** - Como os dados fluem pelo sistema
-- **[Microserviços](Microserviços)** - Detalhamento de cada serviço
 
 ###  Docker & DevOps
-- **[Docker Guia Completo](Docker-Guia-Completo)** - Containers e orquestração
-- **[CI/CD Pipeline](CI-CD-Pipeline)** - Automação e deploy
+- **[Docker Guia Completo](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Docker-Guia-Completo-FlightOnTime)** - Containers e orquestração
+- **[CI/CD Pipeline](https://github.com/Mateus-Redivo/FlightOnTime/wiki/CI-CD-Pipeline-%E2%80%90-FlightOnTime)** - Automação e deploy
 
 ---
 
@@ -75,20 +56,20 @@ FlightOnTime é um **sistema completo de previsão de atrasos de voos** que comb
 ## 🚀 Quick Links
 
 ### Para Desenvolvedores
-- � [Quick Start](Quick-Start) - Começar em 5 minutos
-- 📦 [Guia de Instalação](Guia-de-Instalação) - Setup completo
+- � [Quick Start](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Quick-Start-%E2%80%90-FlightOnTime) - Começar em 5 minutos
+- 📦 [Guia de Instalação](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Guia-de-Instala%C3%A7%C3%A3o-%E2%80%90-FlightOnTime) - Setup completo
 - 🐛 [Reportar Bug](https://github.com/Mateus-Redivo/FlightOnTime/issues/new?template=bug_report.md)
 - ✨ [Solicitar Feature](https://github.com/Mateus-Redivo/FlightOnTime/issues/new?template=feature_request.md)
 
 ### Para Usuários
-- 📖 [Introdução ao Projeto](Introdução-ao-Projeto) - Visão geral
-- 🏗️ [Arquitetura do Sistema](Arquitetura-do-Sistema) - Como funciona
-- � [Fluxo de Dados](Fluxo-de-Dados) - Entenda o fluxo completo
+- 📖 [Introdução ao Projeto](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Introdu%C3%A7%C3%A3o-ao-Projeto-FlightOnTime) - Visão geral
+- 🏗️ [Arquitetura do Sistema](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Arquitetura-do--FlightOnTime) - Como funciona
+- � [Fluxo de Dados](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Fluxo-de-Dados) - Entenda o fluxo completo
 
 ### Para DevOps
-- 🐳 [Docker Guia Completo](Docker-Guia-Completo) - Deploy com containers
-- 🔄 [CI/CD Pipeline](CI-CD-Pipeline) - Automação e testes
-- � [Microserviços](Microserviços) - Detalhes de cada serviço
+- 🐳 [Docker Guia Completo](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Docker-Guia-Completo-FlightOnTime) - Deploy com containers
+- 🔄 [CI/CD Pipeline](https://github.com/Mateus-Redivo/FlightOnTime/wiki/CI-CD-Pipeline-%E2%80%90-FlightOnTime) - Automação e testes
+- � [Microserviços](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Microservi%C3%A7os) - Detalhes de cada serviço
 
 ---
 
@@ -126,7 +107,7 @@ FlightOnTime é um **sistema completo de previsão de atrasos de voos** que comb
 
 ## 🤝 Como Contribuir
 
-1. 📖 Leia o [Guia de Contribuição](Contribuindo)
+1. 📖 Leia o [Guia de Contribuição](https://github.com/Mateus-Redivo/FlightOnTime?tab=contributing-ov-file)
 2. 🍴 Faça um fork do projeto
 3. 🌿 Crie uma branch (`feature/amazing-feature`)
 4. ✅ Adicione testes
@@ -141,7 +122,7 @@ Precisa de ajuda?
 
 - 📧 **Email**: [Criar Issue](https://github.com/Mateus-Redivo/FlightOnTime/issues)
 - 💬 **Discussões**: [GitHub Discussions](https://github.com/Mateus-Redivo/FlightOnTime/discussions)
-- 📚 **Docs**: Navegue pela wiki à esquerda
+- 📚 **Docs**: Navegue pela [wiki](https://github.com/Mateus-Redivo/FlightOnTime/wiki) 
 - 🐛 **Bugs**: [Reportar Bug](https://github.com/Mateus-Redivo/FlightOnTime/issues/new?template=bug_report.md)
 
 ---
