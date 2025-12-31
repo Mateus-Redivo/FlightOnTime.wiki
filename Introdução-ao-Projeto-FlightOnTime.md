@@ -51,11 +51,6 @@ Antecipar atrasos permite que companhias aéreas e aeroportos se preparem melhor
 - 📊 Previsibilidade operacional
 - ⏱️ Redução de congestionamentos
 
-### 4. **Demonstrar Competência Técnica**
-- 🏆 Projeto completo para hackathons
-- 💼 Portfolio profissional
-- 🎓 Exemplo educativo de arquitetura
-- 🚀 Case de sucesso em MLOps
 
 ---
 
