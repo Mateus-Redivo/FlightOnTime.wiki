@@ -697,6 +697,6 @@ Instalação concluída com sucesso! Agora explore:
 
 <div align="center">
 
-**[⬅️ Quick Start](Quick-Start)** | **[Home](Home)** | **[Próximo: Arquitetura ➡️](Arquitetura-do-Sistema)**
+**[⬅️ Quick Start](Quick-Start)** | **[Home](Home)** | **[Próximo: Arquitetura ➡️](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Arquitetura-do--FlightOnTime)**
 
 </div>
