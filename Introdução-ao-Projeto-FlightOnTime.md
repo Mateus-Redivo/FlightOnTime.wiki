@@ -2,7 +2,7 @@
 
 ## 📋 O que é o FlightOnTime?
 
-**FlightOnTime** é um sistema completo e inteligente de **previsão de atrasos de voos** que utiliza Machine Learning para antecipar problemas operacionais na aviação comercial.
+**FlightOnTime** é um sistema completo e inteligente de **previsão de atrasos de voos** que utiliza Machine Learning para antecipar problemas operacionais na aviação.
 
 ### 🎪 Demonstração
 
