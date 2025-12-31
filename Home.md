@@ -17,52 +17,28 @@ Bem-vindo à documentação completa do **FlightOnTime**, um sistema inteligente
 - **[Microserviços](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Microservi%C3%A7os)** - Detalhamento de cada serviço
 - **[Comunicação entre Serviços](Comunicação-entre-Serviços)** - Protocolos e APIs
 
-### 💻 Componentes Técnicos
-- **[API Java (Spring Boot)](API-Java-Spring-Boot)** - Backend principal
-- **[ML Wrapper (Flask)](ML-Wrapper-Flask)** - Camada de integração Python
-- **[Serviço ML](Serviço-ML)** - Modelo de Machine Learning
-- **[Banco de Dados](Banco-de-Dados)** - Estrutura e modelagem
 
-### 🐳 Docker & DevOps
+# 🏠 Wiki FlightOnTime - Início
+
+Bem-vindo à documentação completa do **FlightOnTime**, um sistema inteligente de previsão de atrasos de voos usando Machine Learning!
+
+---
+
+## 📚 Índice da Wiki
+
+### 🎯 Primeiros Passos
+- **[Introdução ao Projeto](Introdução-ao-Projeto)** - O que é, objetivos e visão geral
+- **[Quick Start](Quick-Start)** - Começar em 5 minutos
+- **[Guia de Instalação](Guia-de-Instalação)** - Instalação detalhada passo a passo
+
+### 🏗️ Arquitetura e Design
+- **[Arquitetura do Sistema](Arquitetura-do-Sistema)** - Visão geral da arquitetura
+- **[Fluxo de Dados](Fluxo-de-Dados)** - Como os dados fluem pelo sistema
+- **[Microserviços](Microserviços)** - Detalhamento de cada serviço
+
+###  Docker & DevOps
 - **[Docker Guia Completo](Docker-Guia-Completo)** - Containers e orquestração
-- **[CI/CD Pipeline](CICD-Pipeline)** - Automação e deploy
-- **[Ambientes](Ambientes)** - Dev, staging e produção
-
-### 🧪 Testes e Qualidade
-- **[Estratégia de Testes](Estratégia-de-Testes)** - Visão geral dos testes
-- **[Testes Java](Testes-Java)** - 226 testes unitários
-- **[Testes Python](Testes-Python)** - 78 testes unitários
-- **[Testes de Integração](Testes-de-Integração)** - E2E testing
-
-### 📊 Machine Learning
-- **[Pipeline ML](Pipeline-ML)** - Coleta, limpeza e treinamento
-- **[Modelos Utilizados](Modelos-Utilizados)** - Random Forest, CatBoost
-- **[Feature Engineering](Feature-Engineering)** - Engenharia de features
-- **[Métricas e Avaliação](Métricas-e-Avaliação)** - Performance do modelo
-
-### 🔧 Desenvolvimento
-- **[Configurando Ambiente Local](Configurando-Ambiente-Local)** - Setup desenvolvimento
-- **[Convenções de Código](Convenções-de-Código)** - Padrões e estilo
-- **[Contribuindo](Contribuindo)** - Como contribuir
-- **[Troubleshooting](Troubleshooting)** - Problemas comuns
-
-### 📖 Referência da API
-- **[Endpoints REST](Endpoints-REST)** - Documentação completa da API
-- **[Modelos de Dados](Modelos-de-Dados)** - DTOs e schemas
-- **[Códigos de Erro](Códigos-de-Erro)** - Tratamento de erros
-- **[Autenticação](Autenticação)** - Segurança e tokens
-
-### 🚀 Deploy e Produção
-- **[Deploy Oracle Cloud](Deploy-Oracle-Cloud)** - Guia de deploy
-- **[Monitoramento](Monitoramento)** - Logs e métricas
-- **[Backup e Recovery](Backup-e-Recovery)** - Estratégias de backup
-- **[Performance](Performance)** - Otimizações
-
-### 📝 Recursos Adicionais
-- **[FAQ](FAQ)** - Perguntas frequentes
-- **[Glossário](Glossário)** - Termos técnicos
-- **[Roadmap](Roadmap)** - Próximas features
-- **[Changelog](Changelog)** - Histórico de mudanças
+- **[CI/CD Pipeline](CI-CD-Pipeline)** - Automação e deploy
 
 ---
 
@@ -99,19 +75,20 @@ FlightOnTime é um **sistema completo de previsão de atrasos de voos** que comb
 ## 🚀 Quick Links
 
 ### Para Desenvolvedores
-- 💻 [Configurar Ambiente](Configurando-Ambiente-Local)
+- � [Quick Start](Quick-Start) - Começar em 5 minutos
+- 📦 [Guia de Instalação](Guia-de-Instalação) - Setup completo
 - 🐛 [Reportar Bug](https://github.com/Mateus-Redivo/FlightOnTime/issues/new?template=bug_report.md)
 - ✨ [Solicitar Feature](https://github.com/Mateus-Redivo/FlightOnTime/issues/new?template=feature_request.md)
 
 ### Para Usuários
-- 📖 [Documentação da API](Endpoints-REST)
-- 🧪 [Testar no Swagger](http://localhost:8080/swagger-ui.html)
-- 📋 [Pesquisa de UX](https://forms.gle/x6pCD8qHoaumkivP9)
+- 📖 [Introdução ao Projeto](Introdução-ao-Projeto) - Visão geral
+- 🏗️ [Arquitetura do Sistema](Arquitetura-do-Sistema) - Como funciona
+- � [Fluxo de Dados](Fluxo-de-Dados) - Entenda o fluxo completo
 
 ### Para DevOps
-- 🐳 [Deploy com Docker](Docker-Guia-Completo)
-- ☁️ [Deploy Oracle Cloud](Deploy-Oracle-Cloud)
-- 📊 [Monitoramento](Monitoramento)
+- 🐳 [Docker Guia Completo](Docker-Guia-Completo) - Deploy com containers
+- 🔄 [CI/CD Pipeline](CI-CD-Pipeline) - Automação e testes
+- � [Microserviços](Microserviços) - Detalhes de cada serviço
 
 ---
 
