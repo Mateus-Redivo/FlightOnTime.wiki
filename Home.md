@@ -10,6 +10,8 @@ Bem-vindo à documentação completa do **FlightOnTime**, um sistema inteligente
 - **[Introdução ao Projeto](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Introdu%C3%A7%C3%A3o-ao-Projeto-FlightOnTime)** - O que é, objetivos e visão geral
 - **[Quick Start](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Quick-Start-%E2%80%90-FlightOnTime)** - Começar em 5 minutos
 - **[Guia de Instalação](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Guia-de-Instala%C3%A7%C3%A3o-%E2%80%90-FlightOnTime)** - Instalação detalhada passo a passo
+- **[Glossário](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Gloss%C3%A1rio-%E2%80%90-FlightOnTime)** - Guia de palavras
+https://github.com/Mateus-Redivo/FlightOnTime/wiki/Gloss%C3%A1rio-%E2%80%90-FlightOnTime
 
 ### 🏗️ Arquitetura e Design
 - **[Arquitetura do Sistema](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Arquitetura-do--FlightOnTime)** - Visão geral da arquitetura
