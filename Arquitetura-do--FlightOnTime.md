@@ -1,6 +1,6 @@
 # 🏗️ Arquitetura do FlightOnTime
 
-Entenda como o FlightOnTime foi projetado para ser **escalável**, **resiliente** e **fácil de manter**.
+O FlightOnTime foi projetado para ser no possivel  **escalável**, **resiliente** e **fácil de realizar manutenção**.
 
 ---
 
