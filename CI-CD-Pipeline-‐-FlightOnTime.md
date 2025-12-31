@@ -903,16 +903,11 @@ cache-to: type=gha,mode=max
 
 ---
 
-## 📚 Próximos Passos
-
-- **[Ambientes](Ambientes)** - Dev, staging, production
-- **[Estratégia de Testes](Estratégia-de-Testes)** - Pirâmide de testes
-- **[Monitoramento](Monitoramento)** - Logs, métricas, alertas
 
 ---
 
 <div align="center">
 
-**[⬅️ Docker Guia](Docker-Guia-Completo)** | **[Home](Home)** | **[Próximo: Ambientes ➡️](Ambientes)**
+**[⬅️ Docker Guia](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Docker-Guia-Completo-FlightOnTime)** | **[Home](Home)** | **[Próximo: Ambientes ➡️](Ambientes)**
 
 </div>
