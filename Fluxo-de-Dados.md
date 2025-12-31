@@ -760,14 +760,12 @@ scaler = joblib.load('models/standard_scaler.pkl')
 
 ## 📚 Próximos Passos
 
-- **[Microserviços](Microserviços)** - Detalhes de cada serviço
-- **[API Java](API-Java-Spring-Boot)** - Deep dive no Spring Boot
-- **[ML Wrapper](ML-Wrapper-Flask)** - Detalhes do Flask
+- **[Microserviços](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Microservi%C3%A7os)** - Detalhes de cada serviço
 
 ---
 
 <div align="center">
 
-**[⬅️ Arquitetura](Arquitetura-do-Sistema)** | **[Home](Home)** | **[Próximo: Microserviços ➡️](Microserviços)**
+**[⬅️ Arquitetura](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Arquitetura-do--FlightOnTime)** | **[Home](Home)** | **[Próximo: Microserviços ➡️](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Microservi%C3%A7os)**
 
 </div>
