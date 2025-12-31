@@ -1012,7 +1012,7 @@ docker compose up -d --no-deps --scale fot-api=3
 
 <div align="center">
 
-**[⬅️ Roadmap](Roadmap)** | **[Home](Home)**
+ **[Home](Home)**
 
 ---
 
