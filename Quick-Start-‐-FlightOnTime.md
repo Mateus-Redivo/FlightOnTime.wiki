@@ -319,6 +319,6 @@ ab -n 100 -c 10 \
 
 <div align="center">
 
-**[⬅️ Introdução ao Projeto](Introdução-ao-Projeto)** | **[Home](Home)** | **[Próximo: Guia de Instalação ➡️](Guia-de-Instalação)**
+**[⬅️ Introdução ao Projeto](Introdução-ao-Projeto)** | **[Home](Home)** | **[Próximo: Guia de Instalação ➡️](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Guia-de-Instala%C3%A7%C3%A3o-%E2%80%90-FlightOnTime)**
 
 </div>
