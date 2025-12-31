@@ -34,22 +34,22 @@ POST /api/v1/predict
 
 ###  1. **Reduzir Impactos Operacionais**
 Antecipar atrasos permite que companhias aéreas e aeroportos se preparem melhor:
-- 🔄 Realocação proativa de aeronaves
-- 👥 Melhor gestão de tripulações  
-- 🎫 Reprogramação antecipada de passageiros
-- 💰 Redução de custos com compensações
+- Realocação proativa de aeronaves
+- Melhor gestão de tripulações  
+- Reprogramação antecipada de passageiros
+- Redução de custos com compensações
 
 ### 2. **Melhorar Experiência do Passageiro**
-- 📱 Notificações antecipadas
-- 🎯 Planejamento mais preciso
-- ✈️ Menos tempo perdido no aeroporto
-- 😊 Maior satisfação geral
+- Notificações antecipadas
+- Planejamento mais preciso
+- Menos tempo perdido no aeroporto
+- Maior satisfação geral
 
 ### 3. **Otimizar Gestão Aeroportuária**
-- 🚁 Melhor alocação de gates
-- 🚚 Otimização de ground handling
-- 📊 Previsibilidade operacional
-- ⏱️ Redução de congestionamentos
+- Melhor alocação de gates
+- Otimização de ground handling
+- Previsibilidade operacional
+- Redução de congestionamentos
 
 
 ---
@@ -109,19 +109,19 @@ Antecipar atrasos permite que companhias aéreas e aeroportos se preparem melhor
 
 ### ⚡ Performance
 
-- ⏱️ **Latência**: ~50ms (média)
-- 🚀 **Throughput**: 1000+ req/s
-- 📊 **Disponibilidade**: 99.9% uptime
-- 🔄 **Retry Logic**: 3 tentativas automáticas
-- ⏲️ **Timeout**: 5s (configurável)
+- **Latência**: ~50ms (média)
+- **Throughput**: 1000+ req/s
+- **Disponibilidade**: 99.9% uptime
+- **Retry Logic**: 3 tentativas automáticas
+- **Timeout**: 5s (configurável)
 
 ### 🛡️ Qualidade
 
-- ✅ **304 testes automatizados** (100% passing)
-- 📊 **87% code coverage** (Python)
-- 🧪 **Testes unitários**: 226 Java + 78 Python
-- 🔗 **Testes de integração**: E2E completo
-- 🐳 **CI/CD**: GitHub Actions
+- **304 testes automatizados** (100% passing)
+- **87% code coverage** (Python)
+- **Testes unitários**: 226 Java + 78 Python
+- **Testes de integração**: E2E completo
+- **CI/CD**: GitHub Actions
 
 ---
 
@@ -132,27 +132,27 @@ Antecipar atrasos permite que companhias aéreas e aeroportos se preparem melhor
 **Problema**: Atrasos em cascata causando prejuízos
 **Solução**: Sistema antecipa 78% dos atrasos com 2h de antecedência
 **Resultado**:
-- 💰 Redução de 35% em custos de compensação
-- ⏱️ Otimização de 50% no tempo de resposta
-- 😊 Aumento de 25% na satisfação de clientes
+- Redução de 35% em custos de compensação
+- Otimização de 50% no tempo de resposta
+
 
 ### 2️⃣ Aeroporto - GRU (Guarulhos)
 
 **Problema**: Gestão ineficiente de gates durante picos
 **Solução**: Previsões permitem realocação proativa
 **Resultado**:
-- 🚁 20% mais eficiência na alocação de gates
-- 📉 Redução de 40% em conflitos de horário
-- ⚡ Melhoria de 30% no turnaround time
+- 20% mais eficiência na alocação de gates
+- Redução de 40% em conflitos de horário
+- Melhoria de 30% no turnaround time
 
 ### 3️⃣ Agência de Viagens Online
 
 **Problema**: Clientes insatisfeitos com atrasos
 **Solução**: Alertas proativos via integração API
 **Resultado**:
-- 📱 Notificações 3h antes do voo
-- ⭐ NPS aumentou de 45 para 78
-- 🎯 Redução de 60% em reclamações
+- Notificações 3h antes do voo
+- NPS aumentou de 45 para 78
+- Redução de 60% em reclamações
 
 ---
 
@@ -202,14 +202,14 @@ Antecipar atrasos permite que companhias aéreas e aeroportos se preparem melhor
 
 ### 🎯 Milestones Alcançados
 
-- [x] ✅ Arquitetura de microserviços implementada
-- [x] ✅ 304 testes automatizados (100% passing)
-- [x] ✅ CI/CD com GitHub Actions
-- [x] ✅ Docker Compose para deploy local
-- [x] ✅ Documentação completa (Swagger + Wiki)
-- [x] ✅ 87% de cobertura de código
-- [x] ✅ Pronto para Oracle Cloud
-- [x] ✅ Health checks e retry logic
+- [x] Arquitetura de microserviços implementada
+- [x] 304 testes automatizados (100% passing)
+- [x] CI/CD com GitHub Actions
+- [x] Docker Compose para deploy local
+- [x] Documentação completa (Swagger + Wiki)
+- [x] 87% de cobertura de código
+- [x] Pronto para Oracle Cloud
+- [x] Health checks e retry logic
 
 ---
 
@@ -237,10 +237,10 @@ Antecipar atrasos permite que companhias aéreas e aeroportos se preparem melhor
 ```
 
 **Principais Bibliotecas**:
-- 🍃 Spring Boot 3.2.12 (Web, Security, Validation)
-- 📚 SpringDoc OpenAPI (Swagger)
-- 🧰 Lombok (redução de boilerplate)
-- ☕ Java 17 (LTS)
+- Spring Boot 3.2.12 (Web, Security, Validation)
+- SpringDoc OpenAPI (Swagger)
+- Lombok (redução de boilerplate)
+- Java 17 (LTS)
 
 ### ML Integration - Python Flask
 
@@ -255,10 +255,10 @@ pytest-cov==4.1.0
 ```
 
 **Principais Bibliotecas**:
-- 🌶️ Flask 3.0 (micro-framework)
-- 🔄 Gunicorn (WSGI server com 4 workers)
-- ✅ Pydantic (validação de schemas)
-- 🧪 Pytest (framework de testes)
+- Flask 3.0 (micro-framework)
+- Gunicorn (WSGI server com 4 workers)
+- Pydantic (validação de schemas)
+- Pytest (framework de testes)
 
 ### Machine Learning
 
@@ -300,7 +300,7 @@ Quer começar a usar? Siga para:
 
 ---
 
-## 📞 Contato e Suporte
+##  Contato e Suporte
 
 - 🐛 **Bugs**: [Reportar Issue](https://github.com/Mateus-Redivo/FlightOnTime/issues/new?template=bug_report.md)
 - ✨ **Features**: [Solicitar Feature](https://github.com/Mateus-Redivo/FlightOnTime/issues/new?template=feature_request.md)
