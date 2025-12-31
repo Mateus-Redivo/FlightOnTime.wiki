@@ -424,13 +424,13 @@ return FlightPredictionResponseDTO.builder()
 
 **Total de latência:**
 
-- 🕐 Java validation: ~2ms
-- 🕑 Java → Wrapper: ~5ms
-- 🕒 Wrapper → ML: ~10ms
-- 🕓 ML inference: ~20ms
-- 🕔 Wrapper → Java: ~5ms
-- 🕕 Java → Cliente: ~3ms
-- ⏱️ **Total: ~45-55ms**
+- Java validation: ~2ms
+- Java → Wrapper: ~5ms
+- Wrapper → ML: ~10ms
+- ML inference: ~20ms
+- Wrapper → Java: ~5ms
+- Java → Cliente: ~3ms
+- **Total: ~45-55ms**
 
 ---
 
