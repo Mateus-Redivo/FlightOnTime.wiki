@@ -298,10 +298,10 @@ numpy==1.24.3          # Operações numéricas
 
 Quer começar a usar? Siga para:
 
-1. **[Quick Start](Quick-Start)** - Começar em 5 minutos
-2. **[Guia de Instalação](Guia-de-Instalação)** - Setup completo
-3. **[Arquitetura](Arquitetura-do-Sistema)** - Entender o design
-4. **[API Reference](Endpoints-REST)** - Documentação da API
+1. **[Quick Start](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Quick-Start-%E2%80%90-FlightOnTime)** - Começar em 5 minutos
+2. **[Guia de Instalação](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Guia-de-Instala%C3%A7%C3%A3o-%E2%80%90-FlightOnTime)** - Setup completo
+3. **[Arquitetura](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Arquitetura-do--FlightOnTime)** - Entender o design
+
 
 ---
 
