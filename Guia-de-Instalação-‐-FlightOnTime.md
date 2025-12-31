@@ -690,9 +690,8 @@ docker compose --profile mock up -d
 
 Instalação concluída com sucesso! Agora explore:
 
-- **[Quick Start](Quick-Start)** - Fazer primeira predição
-- **[Arquitetura do Sistema](Arquitetura-do-Sistema)** - Entender o design
-- **[Configurando Ambiente Local](Configurando-Ambiente-Local)** - Setup avançado de dev
+- **[Quick Start](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Quick-Start-%E2%80%90-FlightOnTime)** - Fazer primeira predição
+- **[Arquitetura do Sistema](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Arquitetura-do--FlightOnTime)** - Entender o design
 
 ---
 
