@@ -264,31 +264,6 @@ docker stats
 # Formatado
 docker stats --format "table {{.Name}}\t{{.CPUPerc}}\t{{.MemUsage}}"
 ```
-
----
-
-## 🎓 Próximos Passos
-
-Agora que você já rodou o projeto, explore mais:
-
-### Para Desenvolvedores
-
-1. **[Guia de Instalação](Guia-de-Instalação)** - Setup completo do ambiente de desenvolvimento
-2. **[Arquitetura do Sistema](Arquitetura-do-Sistema)** - Entenda como tudo funciona
-3. **[Configurando Ambiente Local](Configurando-Ambiente-Local)** - Rodar sem Docker
-
-### Para Usuários da API
-
-1. **[Endpoints REST](Endpoints-REST)** - Documentação completa da API
-2. **[Modelos de Dados](Modelos-de-Dados)** - DTOs e schemas
-3. **[Códigos de Erro](Códigos-de-Erro)** - Tratamento de erros
-
-### Para DevOps
-
-1. **[Docker Guia Completo](Docker-Guia-Completo)** - Docker em produção
-2. **[CI/CD Pipeline](CI-CD-Pipeline)** - GitHub Actions
-3. **[Deploy Oracle Cloud](Deploy-Oracle-Cloud)** - Deploy em produção
-
 ---
 
 ## 💡 Dicas Úteis
