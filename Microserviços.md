@@ -837,14 +837,12 @@ PING ml-wrapper (172.18.0.3): 56 data bytes
 
 ## 📚 Próximos Passos
 
-- **[API Java (Spring Boot)](API-Java-Spring-Boot)** - Deep dive no Spring Boot
-- **[ML Wrapper (Flask)](ML-Wrapper-Flask)** - Detalhes do Flask
-- **[Docker Guia Completo](Docker-Guia-Completo)** - Docker em produção
+- **[Docker Guia Completo](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Docker-Guia-Completo-FlightOnTime)** - Docker em produção
 
 ---
 
 <div align="center">
 
-**[⬅️ Fluxo de Dados](Fluxo-de-Dados)** | **[Home](Home)** | **[Próximo: Docker Guia ➡️](Docker-Guia-Completo)**
+**[⬅️ Fluxo de Dados](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Fluxo-de-Dados)** | **[Home](Home)** | **[Próximo: Docker Guia ➡️](https://github.com/Mateus-Redivo/FlightOnTime/wiki/Docker-Guia-Completo-FlightOnTime)**
 
 </div>
