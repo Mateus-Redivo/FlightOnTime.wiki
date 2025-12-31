@@ -1009,13 +1009,6 @@ docker compose up -d --no-deps --scale fot-api=3
 
 ---
 
-## 📚 Próximos Passos
-
-- **[Roadmap](Roadmap)** - Futuro do projeto
-- **[Arquitetura do Sistema](Arquitetura-do-Sistema)** - Visão técnica
-- **[FAQ](FAQ)** - Perguntas frequentes
-
----
 
 <div align="center">
 
