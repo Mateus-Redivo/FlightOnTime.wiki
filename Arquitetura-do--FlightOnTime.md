@@ -8,86 +8,11 @@ O FlightOnTime foi projetado para ser no possivel  **escalável**, **resiliente*
 
 O FlightOnTime utiliza uma **arquitetura de microserviços** com 3 camadas principais:
 
-```
-┌──────────────────────────────────────────────────────────────────┐
-│                          CLIENTE                                 │
-│       (Frontend Web, Mobile App, Postman, cURL, etc)            │
-└────────────────────────────┬─────────────────────────────────────┘
-                             │
-                             │ HTTP REST
-                             │ POST /api/v1/predict
-                             │ JSON Request
-                             │
-                             ↓
-┌──────────────────────────────────────────────────────────────────┐
-│                    CAMADA 1: API JAVA                            │
-│                   (Spring Boot 3.2.12)                           │
-│                                                                   │
-│  ┌────────────┐   ┌─────────────┐   ┌──────────────┐           │
-│  │ Controller │ → │  Service    │ → │ RestTemplate │           │
-│  │ @RestCtrl  │   │ @Service    │   │ HTTP Client  │           │
-│  └────────────┘   └─────────────┘   └──────────────┘           │
-│                                                                   │
-│  Responsabilidades:                                              │
-│  ✅ Validação de entrada (Bean Validation)                      │
-│  ✅ Autenticação e autorização                                  │
-│  ✅ Rate limiting                                                │
-│  ✅ Logging de auditoria                                         │
-│  ✅ Transformação de DTOs                                        │
-│  ✅ Exception handling global                                    │
-│                                                                   │
-│  Porta: 8080                                                     │
-└────────────────────────────┬─────────────────────────────────────┘
-                             │
-                             │ HTTP Internal
-                             │ POST http://ml-wrapper:5000/predict
-                             │
-                             ↓
-┌──────────────────────────────────────────────────────────────────┐
-│                 CAMADA 2: ML WRAPPER                             │
-│                    (Flask 3.0 + Python 3.11)                     │
-│                                                                   │
-│  ┌────────────┐   ┌──────────────┐   ┌──────────────┐          │
-│  │   Routes   │ → │  Validators  │ → │  ML Client   │          │
-│  │ @app.route │   │  Pydantic    │   │  requests    │          │
-│  └────────────┘   └──────────────┘   └──────────────┘          │
-│                                                                   │
-│  Responsabilidades:                                              │
-│  ✅ Adapter entre Java e Python                                 │
-│  ✅ Feature engineering adicional                                │
-│  ✅ Retry logic com backoff exponencial                          │
-│  ✅ Circuit breaker pattern                                      │
-│  ✅ Caching de resultados                                        │
-│  ✅ Logging estruturado                                          │
-│                                                                   │
-│  Porta: 5000                                                     │
-└────────────────────────────┬─────────────────────────────────────┘
-                             │
-                             │ HTTP Internal
-                             │ POST http://ml-service:8001/predict
-                             │
-                             ↓
-┌──────────────────────────────────────────────────────────────────┐
-│                 CAMADA 3: SERVIÇO ML                             │
-│                    (Python 3.11 + scikit-learn)                  │
-│                                                                   │
-│  ┌────────────┐   ┌──────────────┐   ┌──────────────┐          │
-│  │  Endpoint  │ → │ Model Loader │ → │  Inference   │          │
-│  │  FastAPI   │   │ joblib.load  │   │ predict_proba│          │
-│  └────────────┘   └──────────────┘   └──────────────┘          │
-│                                                                   │
-│  Responsabilidades:                                              │
-│  ✅ Carregar modelo treinado (Random Forest / CatBoost)         │
-│  ✅ Feature scaling (StandardScaler)                             │
-│  ✅ Predição + probabilidades                                    │
-│  ✅ Monitoramento de performance                                 │
-│  ✅ Model versioning                                             │
-│                                                                   │
-│  Porta: 8001 (produção) ou 8000 (mock)                          │
-└──────────────────────────────────────────────────────────────────┘
-```
-
----
+<img 
+  src="https://github.com/YorranPetrick/Images_FlightOnTime/blob/main/FlightOnTime%20Imagem%20Arquitetura.png" 
+  alt="Arquitetura do FlightOnTime" 
+  width="800" 
+/>
 
 ## 🎯 Princípios Arquiteturais
 
