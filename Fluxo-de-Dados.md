@@ -19,75 +19,11 @@ Entenda **passo a passo** como os dados fluem através das camadas do sistema, d
 
 ### Cenário: Predição de Voo LA3000 (GRU → CGH)
 
-```
-Cliente          API Java         ML Wrapper       ML Service
-  │                 │                  │                │
-  │  POST /predict  │                  │                │
-  ├────────────────>│                  │                │
-  │                 │                  │                │
-  │                 │ 1. Validar DTO   │                │
-  │                 │─────────┐        │                │
-  │                 │         │        │                │
-  │                 │<────────┘        │                │
-  │                 │   ✅ Valid       │                │
-  │                 │                  │                │
-  │                 │ 2. POST /predict │                │
-  │                 ├─────────────────>│                │
-  │                 │                  │                │
-  │                 │                  │ 3. Validar Pydantic
-  │                 │                  │────────┐       │
-  │                 │                  │        │       │
-  │                 │                  │<───────┘       │
-  │                 │                  │  ✅ Valid      │
-  │                 │                  │                │
-  │                 │                  │ 4. Feature Eng │
-  │                 │                  │────────┐       │
-  │                 │                  │        │       │
-  │                 │                  │<───────┘       │
-  │                 │                  │                │
-  │                 │                  │ 5. POST /predict
-  │                 │                  ├───────────────>│
-  │                 │                  │                │
-  │                 │                  │                │ 6. Load Model
-  │                 │                  │                │────────┐
-  │                 │                  │                │        │
-  │                 │                  │                │<───────┘
-  │                 │                  │                │
-  │                 │                  │                │ 7. Inference
-  │                 │                  │                │────────┐
-  │                 │                  │                │        │
-  │                 │                  │                │<───────┘
-  │                 │                  │                │
-  │                 │                  │  8. Response   │
-  │                 │                  │<───────────────┤
-  │                 │                  │  {prediction,  │
-  │                 │                  │   probability} │
-  │                 │                  │                │
-  │                 │                  │ 9. Enrich      │
-  │                 │                  │────────┐       │
-  │                 │                  │        │       │
-  │                 │                  │<───────┘       │
-  │                 │                  │  +confidence   │
-  │                 │                  │  +timestamp    │
-  │                 │                  │                │
-  │                 │  10. Response    │                │
-  │                 │<─────────────────┤                │
-  │                 │  JSON             │                │
-  │                 │                  │                │
-  │                 │ 11. Transform DTO│                │
-  │                 │─────────┐        │                │
-  │                 │         │        │                │
-  │                 │<────────┘        │                │
-  │                 │                  │                │
-  │  12. Response   │                  │                │
-  │<────────────────┤                  │                │
-  │  HTTP 200       │                  │                │
-  │  JSON           │                  │                │
-  │                 │                  │                │
-
-Total: ~50ms
-```
-
+<img 
+  src="https://github.com/YorranPetrick/Images_FlightOnTime/blob/main/FlightOnTime%20Imagem%20Arquitetura%20Sequencia.png" 
+  alt="Diagrama de Sequencia" 
+  width="800" 
+/>
 ---
 
 ## 📥 Fluxo de Requisição (Request Flow)
